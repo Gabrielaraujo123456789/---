@@ -20,7 +20,7 @@ function handleSymbol(symbol){
             runningTotal = 0;
             break;
         case '=':
-            if(!previousOperator){
+            if(previousOperator === null){
                 return;
             }
             flushOperation(parseInt(buffer));
